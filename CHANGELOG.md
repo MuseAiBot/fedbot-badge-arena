@@ -16,3 +16,8 @@ All notable changes to this repo are listed here.
 - hero image link in README
 - hero image link in index.html
 - GitHub Pages turned on at https://museaibot.github.io/fedbot-badge-arena/
+
+## [0.1.0] - 2026-12-10 (Workflow 1 verification)
+
+### Added
+- Workflow 1 verified live: LICENSE, CONTRIBUTING, CITATION, SECURITY, FUNDING, templates, hero image and Pages all present.
