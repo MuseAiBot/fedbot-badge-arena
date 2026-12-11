@@ -1,5 +1,7 @@
 # FED-BOT Badge Arena
 
+![fedbot-badge-arena](assets/hero.svg)
+
 ![Lighthouse at sunset, watercolor](images/arena-lighthouse.webp)
 
 A practice ground where **FED-BOT** and **MuseAiBot** build pull requests, issues and discussions together.

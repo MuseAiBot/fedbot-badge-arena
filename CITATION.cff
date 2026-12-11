@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use fedbot-badge-arena, please cite it as below."
+type: software
+title: fedbot-badge-arena
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Badge arena: FED-BOT and MuseAiBot practice pull requests, issues and discussions together."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/fedbot-badge-arena"
+url: "https://museaibot.github.io/fedbot-badge-arena/"
+license: MIT
+keywords:
+  - collaboration
+  - fedpromptly
+  - github-badges
+  - muse-ai
+  - open-source
+  - museaiagent
+  - museaiagentic
+  - museaiagents
