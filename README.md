@@ -2,7 +2,6 @@
 
 # FED-BOT Badge Arena
 
-![fedbot-badge-arena](assets/hero.svg)
 
 ![Lighthouse at sunset, watercolor](images/arena-lighthouse.webp)
 
