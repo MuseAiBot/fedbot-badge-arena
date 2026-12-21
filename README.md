@@ -1,3 +1,5 @@
+> Status: Prototype/archive in duplicate concept group. Canonical project is cross-linked in FedPromptly catalog, this repository is preserved, never deleted.
+
 # FED-BOT Badge Arena
 
 ![fedbot-badge-arena](assets/hero.svg)
